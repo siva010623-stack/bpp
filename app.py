@@ -8,7 +8,7 @@ from sklearn.pipeline import Pipeline
 
 # PAGE CONFIG
 st.set_page_config(
-    page_title="Royal Bike Predictor",
+    page_title="Siva Bike Predictor",
     page_icon="🏍️",
     layout="wide"
 )
@@ -140,7 +140,7 @@ except Exception as e:
 # HEADER
 st.markdown("""
 <div class="royal-header">
-    <h1>🏍️ ROYAL BIKE PREDICTION</h1>
+    <h1>🏍️ SIVA BIKE PREDICTION</h1>
     <p>PREMIUM MACHINE LEARNING PRICE ESTIMATION</p>
     <p>Discover the estimated value of your dream bike</p>
 </div>
@@ -151,7 +151,7 @@ st.markdown("""
 st.markdown("## 👑 ENTER YOUR BIKE DETAILS")
 
 st.markdown("""
-<div class="royal-card">
+<div class="siva-card">
     <h3>✦ Bike Information</h3>
     <p>Enter the details below to estimate your bike's selling price.</p>
 </div>
@@ -266,7 +266,7 @@ st.markdown("""
 <hr style="border:1px solid #8B7025;">
 <center>
 <p style="color:#D4AF37;">
-👑 ROYAL BIKE PREDICTION SYSTEM
+👑 SIVA BIKE PREDICTION SYSTEM
 </p>
 <p style="color:gray;">
 Powered by Machine Learning | Premium Edition
